@@ -3,7 +3,7 @@
 ~~~js
 StartupEvents.registry("equipment_benediction:equipment_set",event =>{
     event.create("diamond_set")
-        .Properties(100,5)
+        .properties(100,5)
         .addEffectModifier("minecraft:jump_boost", -1, 0)
         .color(0x7a7b78)
 })
@@ -11,7 +11,7 @@ StartupEvents.registry("equipment_benediction:equipment_set",event =>{
 
 ## methods
 ~~~js
-Properties(int rarity, int level) // 设置属性
+properties(int rarity, int level) // 设置属性
 addEffectModifier(MobEffect effect, int duration, int amplifier) // 添加效果词条
 addAttributeModifier(Attribute attribute, String uuid, double value, AttributeModifier.Operation operation) // 添加属性词条
 addEvent(String eventClass, Consumer<?> consumer) // 添加事件
