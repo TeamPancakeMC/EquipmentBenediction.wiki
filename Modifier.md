@@ -3,7 +3,7 @@
 ~~~js
 StartupEvents.registry("equipment_benediction:modifier",event =>{
     event.create("jump")
-        .Properties(100,5)
+        .properties(100,5)
         .addEffectModifier("minecraft:jump_boost", -1, 0)
         .color(0x7a7b78)
 })
