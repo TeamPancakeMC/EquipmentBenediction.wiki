@@ -12,7 +12,7 @@ StartupEvents.registry("equipment_benediction:modifier",event =>{
 
 ## methods
 ~~~
-Properties(int rarity, int level) // 设置属性
+properties(int rarity, int level) // 设置属性
 addEffectModifier(MobEffect effect, int duration, int amplifier) // 添加效果词条
 addAttributeModifier(Attribute attribute, String uuid, double value, AttributeModifier.Operation operation) // 添加属性词条
 addEvent(String eventClass, Consumer<?> consumer) // 添加事件
